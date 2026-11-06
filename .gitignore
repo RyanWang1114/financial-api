@@ -1,0 +1,15 @@
+# Local Go builds and test artifacts
+/financial-api
+/financial-api.exe
+*.test
+*.test.exe
+*.out
+/coverage/
+
+# Local settings and temporary tools
+.env
+.env.*
+!.env.example
+.tools/
+.idea/
+.vscode/
